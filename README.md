@@ -71,7 +71,7 @@ SQLAlchemy, JWT and Google Gemini API.
 | Technical Assessments | ✅ Completed |
 | Verified Skills Dashboard | ✅ Completed |
 | Placement Readiness Score | ✅ Completed |
-| AI Skill Gap Analyzer | ⏳ Planned |
+| AI Skill Gap Analyzer | 🟡 In Progress |
 | Personalized Career Roadmap | ⏳ Planned |
 | AI Video Mock Interview | ⏳ Planned |
 
