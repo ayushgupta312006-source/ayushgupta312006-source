@@ -69,8 +69,8 @@ SQLAlchemy, JWT and Google Gemini API.
 | Student Profile Management | ✅ Completed |
 | AI Resume Analyzer | ✅ Completed |
 | Technical Assessments | ✅ Completed |
-| Verified Skills Dashboard | 🟡 In Progress |
-| Placement Readiness Score | ⏳ Planned |
+| Verified Skills Dashboard | ✅ Completed |
+| Placement Readiness Score | ✅ Completed |
 | AI Skill Gap Analyzer | ⏳ Planned |
 | Personalized Career Roadmap | ⏳ Planned |
 | AI Video Mock Interview | ⏳ Planned |
